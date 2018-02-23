@@ -19,13 +19,13 @@ This section consists of  technical questions pertaining to the applicatios, It 
 
 "Confidential information should be shared with the intended audience only. 
 The disclosure of such information may cause significant damage to the organization.
-First and Last name, Email address, Phone#, Driver’s License, State identification card, Passport number,Social Security Number,Individual Taxpayer Identification Number (ITIN), Business Strategies,Risks and vulnerabilities,Cvent Client Account numbers,Credit Card numbers"
+First and Last name, Email address, Phone#, Driver’s License, State identification card, Passport number,Social Security Number,Individual Taxpayer Identification Number (ITIN), Business Strategies,Risks and vulnerabilities,Client Account numbers,Credit Card numbers"
 
 ## Internal Data Classification:
 "Internal information should not be shared outside the organization and disclosure of such information may cause potential loss to the organization, Policies, Manual, Guidelines, Business knowledge"
 
 ## Public Data Classsfication:
-"The disclosure of such information may not not harm the organization. Ads hosted in Cvent website, press release"
+"The disclosure of such information may not not harm the organization. Ads hosted in website, press release"
 
 # Application Team Response
 
