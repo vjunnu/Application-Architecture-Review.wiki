@@ -15,17 +15,19 @@ This section does the Information Gathering of the application to understand the
 This section consists of  technical questions pertaining to the applicatios, It covers the end to end implemenation in the application 
 
 # Data Classification:
-## Confidential Data Classification
+Every organization has customizes the data classification according to the business needs. This project does the classification on a generic basis. The end user can modify as per the requirements. 
 
-"Confidential information should be shared with the intended audience only. 
-The disclosure of such information may cause significant damage to the organization.
-First and Last name, Email address, Phone#, Driver’s License, State identification card, Passport number,Social Security Number,Individual Taxpayer Identification Number (ITIN), Business Strategies,Risks and vulnerabilities,Client Account numbers,Credit Card numbers"
+## Business Confidential Data:
 
-## Internal Data Classification:
-"Internal information should not be shared outside the organization and disclosure of such information may cause potential loss to the organization, Policies, Manual, Guidelines, Business knowledge"
+* The business confidential information that can be only shared with limited to the organization and its clients in case of a product based company.
+* In case of compromise, this could lead to serious Reputation/Business damage  
+* Personally Identifiable information such as First and Last name, Email address, Phone#, Driver’s License, State identification card, Passport number, Social Security Number, Individual Taxpayer Identification Number (ITIN), Business Strategies,Risks and vulnerabilities,Client Account numbers,Credit Card numbers"
 
-## Public Data Classsfication:
-"The disclosure of such information may not not harm the organization. Ads hosted in website, press release"
+## Restricted Data :
+* Information restricted to the organization and disclosure of such information may cause potential loss to the organization, Policies, Manual, Guidelines, Business knowledge"
+
+## Public Data:
+* Data should be classified as Public when the unauthorized disclosure, alteration or destruction of that data would results in little or no risk. Ads hosted in website, press release"
 
 # Application Team Response
 
